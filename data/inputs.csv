@@ -1,0 +1,30 @@
+technology,parameter,value,unit,source,note
+solar_pv,capex,667,USD/kW,"IRENA (2026), Renewable power generation costs in 2025","Global weighted average, 2025 USD"
+solar_pv,fixed_om,8.0,USD/kW-yr,NREL ATB (O&M to CAPEX ratio of 1.2:100) applied to capex,Assumed 1.2 percent of capex
+solar_pv,variable_om,0,USD/MWh,Assumption,No fuel cost
+solar_pv,capacity_factor,0.16,fraction,IRENA (2026),"Global weighted average, 2025"
+solar_pv,lifetime,25,years,IRENA economic-life assumption,Used in the capital recovery factor
+solar_pv,emissions,0,tCO2/MWh,Operational emissions only,Life-cycle emissions ignored
+onshore_wind,capex,1550,USD/kW,"IRENA (2026), Table 2.1","Africa weighted average, 2025 USD"
+onshore_wind,fixed_om,43,USD/kW-yr,"NREL ATB (Stehly et al., 2020)",United States estimate used as a proxy
+onshore_wind,variable_om,0,USD/MWh,Assumption,No fuel cost
+onshore_wind,capacity_factor,0.43,fraction,"IRENA (2026), regional table","Africa weighted average, 2025"
+onshore_wind,lifetime,25,years,IRENA economic-life assumption,Used in the capital recovery factor
+onshore_wind,emissions,0,tCO2/MWh,Operational emissions only,Life-cycle emissions ignored
+hydropower,capex,2079,USD/kW,IRENA (2026),"Global weighted average, 2025 USD"
+hydropower,fixed_om,52,USD/kW-yr,"IRENA (2012), Hydropower cost analysis",Assumed 2.5 percent of capex (large hydro typically 2 to 2.5 percent)
+hydropower,variable_om,0,USD/MWh,Assumption,No fuel cost
+hydropower,capacity_factor,0.43,fraction,IRENA (2026),"Global weighted average, 2025; Nigeria's existing fleet averaged about 0.37 in 2024"
+hydropower,lifetime,30,years,IRENA economic-life assumption,Used in the capital recovery factor
+hydropower,emissions,0,tCO2/MWh,Operational emissions only,Life-cycle emissions ignored
+gas_ccgt,capex,2000,USD/kW,IRENA (2026),New combined-cycle cost roughly doubled (about 2400 in the US); low case 1100 from US planning documents
+gas_ccgt,fixed_om,30,USD/kW-yr,US utility planning documents,Assumed mid-point of a 15 to 49 range
+gas_ccgt,variable_om,2.0,USD/MWh,US utility planning documents,Range 1.1 to 3.3
+gas_ccgt,heat_rate,6.2,MMBtu/MWh,US utility planning documents,Range 6.1 to 6.5
+gas_ccgt,fuel_price,2.18,USD/MMBtu,"NMDPRA domestic base price, power sector, from 1 April 2026",Transport and statutory fees excluded; test higher prices
+gas_ccgt,capacity_factor,0.85,fraction,Assumption,US planning documents use about 0.89; Nigerian gas supply is less reliable
+gas_ccgt,lifetime,30,years,US utility planning document,Used in the capital recovery factor
+gas_ccgt,emissions,0.33,tCO2/MWh,0.053 tCO2/MMBtu x heat rate of 6.2,Calculated; 0.053 is the standard carbon content of natural gas
+system,discount_rate,0.12,fraction,IRENA (2025) cost-of-capital assumption for Africa,Base case; test range 0.08 to 0.20
+system,demand,37094,GWh/yr,NERC 2024 annual report (via press report),Grid generation in 2024; real demand is higher
+system,hours_per_year,8760,hours,Calendar,Used with capacity factors
