@@ -55,6 +55,8 @@ def solve(params, cap=None, r=None, demand=None):
     cap    : emissions limit in tonnes CO2 per year (None = no limit)
     r      : discount rate (None = value in the inputs file)
     demand : MWh per year (None = value in the inputs file, converted from GWh)
+
+    Each technology may supply at most max_share of annual demand.
     """
     cap_cost, var_cost, emis, cf = unit_costs(params, r)
     hours = params["system"]["hours_per_year"]
@@ -70,6 +72,11 @@ def solve(params, cap=None, r=None, demand=None):
         row[i] = -cf[i] * hours
         row[n + i] = 1.0
         A_ub.append(row); b_ub.append(0.0)
+    for i, t in enumerate(TECHS):            # g_i <= max_share_i * D
+        share = params[t].get("max_share", 1.0)
+        if share < 1.0:
+            row = np.zeros(2 * n); row[n + i] = 1.0
+            A_ub.append(row); b_ub.append(share * D)
     row = np.zeros(2 * n); row[n:] = -1.0    # -sum(g) <= -D  (demand)
     A_ub.append(row); b_ub.append(-D)
     carbon_row = None
