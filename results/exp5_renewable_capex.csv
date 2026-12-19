@@ -1,0 +1,5 @@
+renewable_capex_multiplier,feasible,avg_cost_usd_per_mwh,shadow_price_usd_per_t,emissions_mt,solar_pv_share_pct,onshore_wind_share_pct,hydropower_share_pct,gas_ccgt_share_pct
+1.0,True,60.73004811817612,89.19101294246488,6.12051,20.0,20.0,10.0,50.0
+1.25,True,68.10001665727613,141.09880221832515,6.12051,20.0,20.0,10.0,50.0
+1.5,True,75.46998519637611,193.0065914941854,6.12051,20.0,20.0,10.0,50.0
+2.0,True,90.20992227457613,296.82217004590603,6.12051,20.0,20.0,10.0,50.0
