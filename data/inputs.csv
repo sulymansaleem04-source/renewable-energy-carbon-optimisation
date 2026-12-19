@@ -25,6 +25,10 @@ gas_ccgt,fuel_price,2.18,USD/MMBtu,"NMDPRA domestic base price, power sector, fr
 gas_ccgt,capacity_factor,0.85,fraction,Assumption,US planning documents use about 0.89; Nigerian gas supply is less reliable
 gas_ccgt,lifetime,30,years,US utility planning document,Used in the capital recovery factor
 gas_ccgt,emissions,0.33,tCO2/MWh,0.053 tCO2/MMBtu x heat rate of 6.2,Calculated; 0.053 is the standard carbon content of natural gas
+solar_pv,max_share,0.2,fraction,Assumption,Stylised limit on share of annual generation (storage and grid integration not modelled)
+onshore_wind,max_share,0.2,fraction,Assumption,Stylised limit on share of annual generation (storage and grid integration not modelled)
+hydropower,max_share,0.3,fraction,NERC 2024 (hydropower supplied 30.9 percent of grid generation),Limit set near the current hydro share
+gas_ccgt,max_share,1.0,fraction,Assumption,No limit on gas
 system,discount_rate,0.12,fraction,IRENA (2025) cost-of-capital assumption for Africa,Base case; test range 0.08 to 0.20
 system,demand,37094,GWh/yr,NERC 2024 annual report (via press report),Grid generation in 2024; real demand is higher
 system,hours_per_year,8760,hours,Calendar,Used with capacity factors
