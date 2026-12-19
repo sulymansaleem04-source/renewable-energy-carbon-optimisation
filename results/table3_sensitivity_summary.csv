@@ -1,0 +1,9 @@
+Sensitivity,Result
+"Shadow price at 50% cap, discount rate 6%",45 USD/t
+"Shadow price at 50% cap, discount rate 12% (base)",89 USD/t
+"Shadow price at 50% cap, discount rate 20%",155 USD/t
+Gas price at which wind becomes cheaper than gas (no cap),3.95 USD/MMBtu
+"Shadow price at 50% cap, gas capex 1,100 USD/kW",135 USD/t
+"Shadow price at 50% cap, gas capex 2,400 USD/kW",69 USD/t
+"Shadow price at 50% cap, gas price 4 USD/MMBtu",55 USD/t
+"Shadow price at 50% cap, gas price 6 USD/MMBtu",17 USD/t

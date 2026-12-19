@@ -1,0 +1,5 @@
+Technology,Capex (USD/kW),Fixed O&M (USD/kW-yr),Fuel + variable O&M (USD/MWh),Capacity factor,Life (years),Emissions (tCO2/MWh),CRF at 12%,LCOE (USD/MWh)
+Solar PV,667.0,8.0,0.0,0.16,25.0,0.0,0.127,66.383
+Onshore wind,1550.0,43.0,0.0,0.43,25.0,0.0,0.127,63.88
+Hydropower,2079.0,52.0,0.0,0.43,30.0,0.0,0.124,82.323
+Gas (CCGT),2000.0,30.0,15.516,0.85,30.0,0.33,0.124,52.89

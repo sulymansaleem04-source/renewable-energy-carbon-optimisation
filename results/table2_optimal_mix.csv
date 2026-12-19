@@ -1,0 +1,6 @@
+Emissions cap,Solar PV share (%),Onshore wind share (%),Hydropower share (%),Gas (CCGT) share (%),Emissions (Mt CO2),Annual cost (USD m),Average cost (USD/MWh),Cost increase vs no cap (%),Shadow price (USD/t)
+No cap,0.0,0.0,0.0,100.0,12.2,1961.9,52.9,0.0,
+90% of no-cap,0.0,10.0,0.0,90.0,11.0,2002.7,54.0,2.1,33.3
+70%,10.0,20.0,0.0,70.0,8.6,2093.5,56.4,6.7,40.9
+50%,20.0,20.0,10.0,50.0,6.1,2252.7,60.7,14.8,89.2
+30% (tightest feasible),20.0,20.0,30.0,30.0,3.7,2471.1,66.6,26.0,89.2
