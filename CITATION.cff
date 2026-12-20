@@ -1,1 +1,18 @@
-
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Mathematical Optimisation of Renewable Energy Investment under Carbon Emission Constraints: A Modelling Approach"
+authors:
+  - family-names: "Sulyman"
+    given-names: "Saleem"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/sulymansaleem04-source/renewable-energy-carbon-optimisation"
+abstract: "A linear programming model of Nigeria's power plant mix under an emissions cap. The model chooses the cheapest mix of solar PV, onshore wind, hydropower and gas, reports the shadow price of carbon, and tests how the results change with the discount rate, gas price, build costs and build limits. At a 12 percent discount rate the shadow price of carbon rises in steps from USD 33 to USD 89 per tonne, and the cost of capital is the most important driver of the result."
+keywords:
+  - energy optimisation
+  - linear programming
+  - carbon shadow price
+  - cost of capital
+  - renewable energy
+  - Nigeria
